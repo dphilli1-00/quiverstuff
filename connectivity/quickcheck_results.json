@@ -1,0 +1,16 @@
+{
+  "best_f1": 0.7266591676040496,
+  "params": {
+    "stim_dur": 0.08814104692726604,
+    "stim_min_isi": 0.6669024815645572,
+    "pre_stim_quiet_s": 0.07031922875510425,
+    "n_pulses": 22,
+    "pulse_width_frac": 0.3881480124112927,
+    "intensity_start": 0.9850622121442292,
+    "intensity_end": 0.40785883195495465,
+    "illumination_power_mw": 2.2132291788514213
+  },
+  "n_reps_est": 1,
+  "total_time": 95.89052811846156,
+  "n_trials_total": 100
+}

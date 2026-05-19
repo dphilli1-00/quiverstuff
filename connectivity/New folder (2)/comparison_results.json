@@ -1,0 +1,62 @@
+{
+  "Hadamard": {
+    "f1": 0.8873517786561266,
+    "wall_s": 71.40293097496033,
+    "n_patterns": 127,
+    "protocol": {
+      "stim_dur": 0.6212138234367919,
+      "stim_min_isi": 1.0712138234367918,
+      "illumination_power_mw": 0.18476644775031956,
+      "n_pulses": 21,
+      "pulse_width_frac": 0.23148321205596833,
+      "intensity_start": 0.24560266275371748,
+      "intensity_end": 0.5822712972518087,
+      "pre_stim_quiet_s": 0.15709876598084443
+    }
+  },
+  "SingleCell": {
+    "f1": 0.28308645561041723,
+    "wall_s": 50.918548345565796,
+    "n_patterns": 100,
+    "protocol": {
+      "stim_dur": 1.3881783747387249,
+      "stim_min_isi": 1.8381783747387248,
+      "illumination_power_mw": 3.9628598269887227,
+      "n_pulses": 25,
+      "pulse_width_frac": 0.7345335744509863,
+      "intensity_start": 0.8819359262231835,
+      "intensity_end": 0.7574977151020631,
+      "pre_stim_quiet_s": 0.2575318482765003
+    }
+  },
+  "RandomSubset": {
+    "f1": 0.2710376389278042,
+    "wall_s": 373.5000674724579,
+    "n_patterns": 400,
+    "protocol": {
+      "stim_dur": 0.8852390993959858,
+      "stim_min_isi": 1.3352390993959857,
+      "illumination_power_mw": 3.1420417545951644,
+      "n_pulses": 7,
+      "pulse_width_frac": 0.3469335791878098,
+      "intensity_start": 0.5245033591244516,
+      "intensity_end": 0.07548609909171872,
+      "pre_stim_quiet_s": 0.11903844183437083
+    }
+  },
+  "Simplex": {
+    "f1": 0.5431241655540721,
+    "wall_s": 85.17300772666931,
+    "n_patterns": 57,
+    "protocol": {
+      "stim_dur": 0.7049137106108215,
+      "stim_min_isi": 1.1549137106108216,
+      "illumination_power_mw": 0.7862904916418825,
+      "n_pulses": 17,
+      "pulse_width_frac": 0.5583514623663268,
+      "intensity_start": 0.34156029517979014,
+      "intensity_end": 0.4392141208037097,
+      "pre_stim_quiet_s": 0.10933004266024984
+    }
+  }
+}
